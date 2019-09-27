@@ -1,0 +1,3 @@
+    There is a huge gender gap in tech industry. It was surprising to read stats such as only 10% of the tech workforce at Twitter is female. With programs like Code Fellows, I hope more females have access to become successful members in the tech industry, and develop leadership roles.
+    Diversity, in addition to ethnic backgrounds, gender, applies to people that have a different educational background, life experiences, people that reached to a destination via an untraditional path. I think diversity matters greatly, especially in the tech industry: combining ideas from people that have a different background can spark something really innovative.
+    
